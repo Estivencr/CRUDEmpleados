@@ -1,0 +1,11 @@
+C:\Users\Usuario\source\repos\AdminEmpleados\bin\Debug\AdminEmpleados.exe.config
+C:\Users\Usuario\source\repos\AdminEmpleados\bin\Debug\AdminEmpleados.exe
+C:\Users\Usuario\source\repos\AdminEmpleados\bin\Debug\AdminEmpleados.pdb
+C:\Users\Usuario\source\repos\AdminEmpleados\obj\Debug\AdminEmpleados.csproj.AssemblyReference.cache
+C:\Users\Usuario\source\repos\AdminEmpleados\obj\Debug\AdminEmpleados.Form1.resources
+C:\Users\Usuario\source\repos\AdminEmpleados\obj\Debug\AdminEmpleados.Properties.Resources.resources
+C:\Users\Usuario\source\repos\AdminEmpleados\obj\Debug\AdminEmpleados.csproj.GenerateResource.cache
+C:\Users\Usuario\source\repos\AdminEmpleados\obj\Debug\AdminEmpleados.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\AdminEmpleados\obj\Debug\AdminEmpleados.exe
+C:\Users\Usuario\source\repos\AdminEmpleados\obj\Debug\AdminEmpleados.pdb
+C:\Users\Usuario\source\repos\AdminEmpleados\obj\Debug\AdminEmpleados.exe.config

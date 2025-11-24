@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Usuario\\source\\repos\\AdminEmpleados\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{01A1EA3A-0213-4761-B939-4E3E80012C96}|AdminEmpleados.csproj|c:\\users\\usuario\\source\\repos\\adminempleados\\bll\\empleadosbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{01A1EA3A-0213-4761-B939-4E3E80012C96}|AdminEmpleados.csproj|solutionrelative:bll\\empleadosbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{01A1EA3A-0213-4761-B939-4E3E80012C96}|AdminEmpleados.csproj|C:\\Users\\Usuario\\source\\repos\\AdminEmpleados\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01A1EA3A-0213-4761-B939-4E3E80012C96}|AdminEmpleados.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{01A1EA3A-0213-4761-B939-4E3E80012C96}|AdminEmpleados.csproj|c:\\users\\usuario\\source\\repos\\adminempleados\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{01A1EA3A-0213-4761-B939-4E3E80012C96}|AdminEmpleados.csproj|C:\\Users\\Usuario\\source\\repos\\AdminEmpleados\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{01A1EA3A-0213-4761-B939-4E3E80012C96}|AdminEmpleados.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01A1EA3A-0213-4761-B939-4E3E80012C96}|AdminEmpleados.csproj|c:\\users\\usuario\\source\\repos\\adminempleados\\dal\\conexiondal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01A1EA3A-0213-4761-B939-4E3E80012C96}|AdminEmpleados.csproj|solutionrelative:dal\\conexiondal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01A1EA3A-0213-4761-B939-4E3E80012C96}|AdminEmpleados.csproj|c:\\users\\usuario\\source\\repos\\adminempleados\\dal\\empleadosdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01A1EA3A-0213-4761-B939-4E3E80012C96}|AdminEmpleados.csproj|solutionrelative:dal\\empleadosdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,19 +26,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "EmpleadosBLL.cs",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\AdminEmpleados\\BLL\\EmpleadosBLL.cs",
-              "RelativeDocumentMoniker": "BLL\\EmpleadosBLL.cs",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\AdminEmpleados\\BLL\\EmpleadosBLL.cs",
-              "RelativeToolTip": "BLL\\EmpleadosBLL.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "ConexionDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\AdminEmpleados\\DAL\\ConexionDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\ConexionDAL.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\AdminEmpleados\\DAL\\ConexionDAL.cs",
+              "RelativeToolTip": "DAL\\ConexionDAL.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwA0AAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-09T01:56:21.04Z",
+              "WhenOpened": "2025-11-11T21:15:09.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmpleadosDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\AdminEmpleados\\DAL\\EmpleadosDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\EmpleadosDAL.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\AdminEmpleados\\DAL\\EmpleadosDAL.cs",
+              "RelativeToolTip": "DAL\\EmpleadosDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T02:25:36.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\AdminEmpleados\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\AdminEmpleados\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAswHMAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T01:11:55.016Z",
               "EditorCaption": ""
             },
             {
